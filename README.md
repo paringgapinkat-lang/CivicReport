@@ -38,17 +38,36 @@ CivicReport is a web-based information system designed to help citizens submit p
 - JavaScript
 - XAMPP
 
+## Project Structure
+
+CivicReport/
+├── admin/
+│   ├── dashboard.php
+│   ├── update-status.php
+│   └── users.php
+├── assets/
+│   └── css/
+├── citizen/
+├── config/
+│   └── database.example.php
+├── includes/
+├── database.sql
+├── index.php
+├── login.php
+├── logout.php
+└── register.php
+
 ## Installation
 
 1. Clone or download this repository.
 2. Place the project folder inside the XAMPP `htdocs` directory.
-3. Create a MySQL database.
-4. Import `database.sql` using phpMyAdmin.
-5. Copy `config/database.example.php` and rename the copy to `database.php`.
-6. Update the database credentials in `config/database.php`.
-7. Start Apache and MySQL from XAMPP.
+3. Start Apache and MySQL from the XAMPP Control Panel.
+4. Open phpMyAdmin and import the `database.sql` file. This will automatically create the `civicreport_db` database and its tables.
+5. Navigate to the `config` folder.
+6. Copy `database.example.php` and rename the copied file to `database.php`.
+7. Update the database credentials in `config/database.php` according to your local MySQL configuration.
 8. Open `http://localhost/CivicReport/` in your browser.
-
+   
 ## Live Demo
 
 https://civicreport.xo.je/
