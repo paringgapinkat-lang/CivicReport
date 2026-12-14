@@ -1,0 +1,3 @@
+<?php if(session_status()===PHP_SESSION_NONE) session_start(); $pageTitle=$pageTitle??'CivicReport'; ?>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title><?= h($pageTitle) ?> | CivicReport</title><link rel="stylesheet" href="/CivicReport/assets/css/style.css"></head><body>
+<header class="topbar"><a class="brand" href="/CivicReport/"> <b>C</b> CivicReport</a><nav><?php if(!empty($_SESSION['user_id'])): ?><span><?= h($_SESSION['name']) ?></span><a href="/CivicReport/logout.php">Logout</a><?php else: ?><a href="/CivicReport/login.php">Login</a><a href="/CivicReport/register.php">Register</a><?php endif; ?></nav></header><main class="container">

@@ -1,0 +1,1 @@
+<?php require_once __DIR__.'/includes/auth.php'; if(empty($_SESSION['user_id'])) header('Location:login.php'); else header('Location:'.(($_SESSION['role']==='admin')?'admin/dashboard.php':'citizen/dashboard.php')); exit; ?>
